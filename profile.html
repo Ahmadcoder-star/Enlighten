@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lens-e-Love</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" />
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+        }
+
+        .hero {
+            height: 100vh;
+            background: url('../images/hero-bg.jpg') center/cover no-repeat;
+            position: relative;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            border-radius: 15px;
+            color: #fff;
+        }
+
+        .gradient-text {
+            background: linear-gradient(45deg, #ff6ec4, #7873f5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(45deg, #ff6ec4, #7873f5);
+            border: none;
+            color: #fff;
+            transition: 0.3s;
+        }
+
+        .btn-gradient:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">📸 Lens-e-Love</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero d-flex align-items-center justify-content-center text-center">
+        <div class="glass-card p-5" data-aos="zoom-in">
+            <h1 class="display-3 fw-bold gradient-text">Lens-e-Love</h1>
+            <p class="lead">Capturing emotions, one frame at a time</p>
+            <a href="#gallery" class="btn btn-gradient btn-lg mt-3">Explore Gallery</a>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="container py-5">
+        <h2 class="text-center mb-5 gradient-text">My Shots</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?nature&sig=1" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?nature&sig=1" class="img-fluid rounded shadow"
+                        alt="Photo 1">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?city&sig=2" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?city&sig=2" class="img-fluid rounded shadow"
+                        alt="Photo 2">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?portrait&sig=3" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?portrait&sig=3" class="img-fluid rounded shadow"
+                        alt="Photo 3">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?street&sig=4" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?street&sig=4" class="img-fluid rounded shadow"
+                        alt="Photo 4">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?travel&sig=5" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?travel&sig=5" class="img-fluid rounded shadow"
+                        alt="Photo 5">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?abstract&sig=6" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?abstract&sig=6" class="img-fluid rounded shadow"
+                        alt="Photo 6">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?mountain&sig=7" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?mountain&sig=7" class="img-fluid rounded shadow"
+                        alt="Photo 7">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?food&sig=8" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?food&sig=8" class="img-fluid rounded shadow"
+                        alt="Photo 8">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?fashion&sig=9" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?fashion&sig=9" class="img-fluid rounded shadow"
+                        alt="Photo 9">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://source.unsplash.com/800x600/?wildlife&sig=10" data-lightbox="gallery">
+                    <img src="https://source.unsplash.com/400x300/?wildlife&sig=10" class="img-fluid rounded shadow"
+                        alt="Photo 10">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container py-5">
+        <h2 class="text-center mb-5 gradient-text">Get in Touch</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Your Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Your Message</label>
+                        <textarea class="form-control" id="message" rows="5"
+                            placeholder="Write your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gradient">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        &copy; 2025 Lens-e-Love | Made with ❤️ by Browser Baba
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You = My Favorite Variable</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Courier New', monospace;
+      background: linear-gradient(to right, #ffdee9, #b5fffc);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .heart {
+      font-size: 3em;
+      color: crimson;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 600px;
+    }
+    #hiddenMessage {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .signature {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #0077cc;
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <div class="heart">❤️</div>
+    <h1>Hello &lt;Crush&gt;</h1>
+    <p>You’re the code that compiles my heart.</p>
+    <button onclick="document.getElementById('hiddenMessage').style.display='block'">
+      Decode My Heart
+    </button>
+    <div id="hiddenMessage">
+      In the infinite loop of life, you're the one condition that always returns true.<br>
+      I've browsed countless tabs, but your smile is the only homepage I want to land on.<br>
+      You're not just a variable in my code — you're the constant that keeps my logic alive.<br><br>
+      If feelings were functions, mine would be recursive — because I keep falling for you again and again.
+    </div>
+    <div class="signature">Yours in every browser,<br>Browser Baba</div>
+  </div>
+</body>
+</html>
